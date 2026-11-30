@@ -1,0 +1,9 @@
+build/
+Game/
+NFS PU/
+runtime_macos_backup/
+tools/venv/
+*.ipa
+*.app
+*.o
+.DS_Store
